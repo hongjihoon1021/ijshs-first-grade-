@@ -1,0 +1,13 @@
+#자료형 예제1
+a=3
+print(a,type(a)) #->'int'(정수형)
+b-1.5
+print(a,type(b)) #->'float'(실수형)
+c=True
+print(c,type(c)) #->'bool'(불형)
+d=False
+print(d,type(d)) #->'bool'(불형)
+e="apple"
+print(e,type(e)) #->'str'(문자형)
+f="2025"
+print(f,type(f) )#->'str'(문자형)
